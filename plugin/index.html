@@ -1,0 +1,52 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI Caption Plugin</title>
+    <script src="index.js"></script>
+    <style>
+      body {
+        margin: 0;
+        padding: 16px;
+        color: #f3f3f3;
+        font-family: "Adobe Clean", "Segoe UI", sans-serif;
+      }
+
+      .panel {
+        display: flex;
+        flex-direction: column;
+        gap: 12px;
+      }
+
+      .status {
+        border: 1px solid #444;
+        border-radius: 8px;
+        padding: 10px;
+        background: rgba(255, 255, 255, 0.03);
+        font-size: 12px;
+        line-height: 1.4;
+        min-height: 40px;
+        white-space: pre-wrap;
+      }
+
+      .status.ok {
+        border-color: #2ea46d;
+      }
+
+      .status.error {
+        border-color: #dc5a5a;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="panel">
+      <sp-heading size="L">AI Caption Plugin</sp-heading>
+      <sp-body>
+        UXP starter panel for Adobe Premiere Pro.
+      </sp-body>
+      <sp-button id="test-connection" variant="primary">Test host connection</sp-button>
+      <div id="status" class="status">Panel loaded...</div>
+    </main>
+  </body>
+</html>

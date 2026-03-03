@@ -1,0 +1,10 @@
+{
+  "name": "ai-caption-plugin-for-premiere-pro",
+  "version": "0.1.0",
+  "private": true,
+  "description": "UXP plugin scaffold for Adobe Premiere Pro",
+  "scripts": {
+    "check": "node -e \"const fs=require('fs'); JSON.parse(fs.readFileSync('plugin/manifest.json','utf8')); console.log('manifest.json is valid JSON');\"",
+    "archive": "mkdir -p dist && cd plugin && zip -r ../dist/ai-caption-plugin-uxp.zip ."
+  }
+}
